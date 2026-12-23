@@ -479,7 +479,7 @@
             <form class="request" id="request" action="https://api.web3forms.com/submit" method="POST">
               <input type="hidden" name="access_key" value="546f59a2-9e2f-425f-8f9c-665b47521bdc">
               <label class="sr-only" for="name">Ваше имя</label>
-              <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" maxlength="80" required>
+              <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" maxlength="80" pattern="[A-Za-zА-Яа-яЁё\s\-]+" title="Только буквы, пробел и дефис" required>
               <label class="sr-only" for="phone">Телефон</label>
               <input id="phone" name="phone" type="tel" placeholder="Телефон" autocomplete="tel" maxlength="20" pattern="[0-9+\(\)\- ]{6,20}" title="Цифры, пробелы, скобки, плюс и дефис" required>
               <label class="sr-only" for="email">E-mail</label>
