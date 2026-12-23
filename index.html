@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ARTEX защищает сети, данные и объекты компаний: аудит, мониторинг и реагирование на инциденты.">
+    <meta name="theme-color" content="#7a1f1f">
+    <title>ARTEX | Защита корпоративной инфраструктуры</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" integrity="sha384-MUdXdzn1OB/0zkr4yGLnCqZ/n9ut5N7Ifes9RP2d5xKsTtcPiuiwthWczWuiqFOn" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha384-vtXRMe3mGCbOeY7l30aIg8H9p3GdeSe4IFlP6G8JMa7o7lXvnz3GFKzPxzJdPfGK" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" integrity="sha384-YGnnOBKslPJVs35GG0TtAZ4uO7BHpHlqJhs0XK3k6cuVb6EBtl+8xcvIIOKV5wB+" crossorigin="anonymous"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header class="site-header" id="top">
+      <div class="bar">
+        <div class="container bar-inner">
+          <a class="brand" href="#top">
+            <img class="logo" src="img/logo.png" alt="" width="50" height="50">
+          </a>
+          <h1>ARTEX</h1>
+          <button class="menu-button" type="button" aria-controls="menu" aria-expanded="false" aria-label="Меню">
+            <span></span>
+          </button>
+          <nav class="menu" id="menu" aria-label="Главное меню">
+            <ul class="menu-list">
+              <li><a class="active" href="#top">Защита</a></li>
+              <li class="has-submenu">
+                <button class="submenu-button" type="button" aria-expanded="false" aria-controls="submenu-services">Решения</button>
+                <ul class="submenu" id="submenu-services">
+                  <li><a href="#audit">Аудит безопасности</a></li>
+                  <li><a href="#access">Контроль доступа</a></li>
+                  <li><a href="#monitoring">Мониторинг</a></li>
+                  <li><a href="#backup">Бэкапы и миграция</a></li>
+                  <li><a href="#network">Корпоративные сети</a></li>
+                </ul>
+              </li>
+              <li><a href="#prices">Тарифы</a></li>
+              <li><a href="#cases">Проекты</a></li>
+              <li class="has-submenu">
+                <button class="submenu-button" type="button" aria-expanded="false" aria-controls="submenu-about">О компании</button>
+                <ul class="submenu" id="submenu-about">
+                  <li><a href="#team">Команда</a></li>
+                  <li><a href="#reviews">Отзывы</a></li>
+                  <li><a href="#partners">Партнёры</a></li>
+                  <li><a href="#faq">Вопросы</a></li>
+                </ul>
+              </li>
+              <li><a href="#contacts">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="hero">
+        <video class="hero-video" src="img/video.mp4" poster="img/poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+        <img class="hero-emblem" src="img/emblem.png" alt="">
+        <div class="container hero-inner">
+          <div class="row align-items-center">
+            <div class="col-12 col-lg-6 hero-text">
+              <h2>Глобальная сила.<br>Наше видение.</h2>
+              <p>Защищаем сети, данные и объекты компаний, которым нельзя останавливаться</p>
+              <a class="button" href="#prices">Тарифы</a>
+            </div>
+            <div class="col-12 col-lg-6">
+              <dl class="row stats">
+                <div class="col-6 col-md-4"><dt>24/7</dt><dd>дежурная смена инженеров</dd></div>
+                <div class="col-6 col-md-4"><dt>15 мин</dt><dd>время реакции на инцидент</dd></div>
+                <div class="col-6 col-md-4"><dt>12 лет</dt><dd>защищаем инфраструктуру</dd></div>
+                <div class="col-6 col-md-4"><dt>180+</dt><dd>инженеров и аналитиков</dd></div>
+                <div class="col-6 col-md-4"><dt>40 000+</dt><dd>часов мониторинга в год</dd></div>
+                <div class="col-6 col-md-4"><dt>300+</dt><dd>объектов под защитой</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="container flex-grow-1">
+      <section class="section" id="services">
+        <h2>12 лет держим<br>оборону бизнеса</h2>
+        <p class="lead-text">Находим уязвимости, закрываем их и следим, чтобы не появились новые</p>
+        <ul class="row plain-list">
+          <li class="col-6 col-lg-3 feature" id="audit">
+            <img src="img/icon-1.svg" alt="" width="64" height="64">
+            <p>Аудит безопасности сети, серверов и рабочих мест</p>
+          </li>
+          <li class="col-6 col-lg-3 feature">
+            <img src="img/icon-2.svg" alt="" width="64" height="64">
+            <p>Защита CRM и клиентских баз от утечек</p>
+          </li>
+          <li class="col-6 col-lg-3 feature">
+            <img src="img/icon-3.svg" alt="" width="64" height="64">
+            <p>Проверка кода и безопасная интеграция сервисов</p>
+          </li>
+          <li class="col-6 col-lg-3 feature" id="access">
+            <img src="img/icon-4.svg" alt="" width="64" height="64">
+            <p>Управление доступом и ролями сотрудников</p>
+          </li>
+          <li class="col-6 col-lg-3 feature" id="monitoring">
+            <img src="img/icon-5.svg" alt="" width="64" height="64">
+            <p>Мониторинг событий и реагирование на атаки</p>
+          </li>
+          <li class="col-6 col-lg-3 feature" id="backup">
+            <img src="img/icon-6.svg" alt="" width="64" height="64">
+            <p>Резервное копирование и перенос данных</p>
+          </li>
+          <li class="col-6 col-lg-3 feature" id="network">
+            <img src="img/icon-7.svg" alt="" width="64" height="64">
+            <p>Настройка и ускорение корпоративных сетей</p>
+          </li>
+          <li class="col-6 col-lg-3 feature">
+            <img src="img/icon-8.svg" alt="" width="64" height="64">
+            <p>Обучение персонала и учебные фишинговые рассылки</p>
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="support">
+        <h2 class="text-center">Поддержка<br>от ARTEX</h2>
+        <ul class="row plain-list benefits">
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">01.</span>
+              <h3>Заявки по почте</h3>
+              <p>Пишите в привычном почтовом клиенте. Каждая заявка получает номер и срок ответа.</p>
+              <img src="img/support-1.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">02.</span>
+              <h3>Прозрачная отчётность</h3>
+              <p>В личном кабинете видно, какие задачи в работе и сколько часов потрачено.</p>
+              <img src="img/support-2.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">03.</span>
+              <h3>Дежурная смена</h3>
+              <p>Инженеры следят за системами круглосуточно, без выходных и праздников.</p>
+              <img src="img/support-3.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">04.</span>
+              <h3>Персональный куратор</h3>
+              <p>Один специалист знает ваш проект целиком и отвечает на любые вопросы.</p>
+              <img src="img/support-4.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">05.</span>
+              <h3>Удобная оплата</h3>
+              <p>Работаем по договору и безналичному расчёту. Закрывающие документы готовим сами.</p>
+              <img src="img/support-5.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">06.</span>
+              <h3>SLA и NDA</h3>
+              <p>Фиксируем в договоре время реакции и конфиденциальность ваших данных.</p>
+              <img src="img/support-6.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">07.</span>
+              <h3>Штатная команда</h3>
+              <p>Над проектом работают сотрудники ARTEX. Подрядчиков со стороны не привлекаем.</p>
+              <img src="img/support-7.svg" alt="">
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-lg-3 benefit-cell">
+            <article class="benefit">
+              <span class="benefit-number">08.</span>
+              <h3>Связь на выбор</h3>
+              <p>Консультируем по телефону, в видеозвонке и в мессенджере.</p>
+              <img src="img/support-8.svg" alt="">
+            </article>
+          </li>
+        </ul>
+      </section>
+      <section class="section wide-dark" id="expertise">
+        <div class="row align-items-center">
+          <div class="col-12 col-lg-6 order-lg-2">
+            <h2>Опыт, проверенный атаками</h2>
+            <ul class="row plain-list facts">
+              <li class="col-12 col-sm-6"><p>Любое изменение сначала проверяем на копии системы</p></li>
+              <li class="col-12 col-sm-6"><p>Отвечаем за результат по договору, а не на словах</p></li>
+              <li class="col-12 col-sm-6"><p>Разрабатываем собственный <a href="#cases">модуль ARTEX Core</a> для хранения ключей</p></li>
+              <li class="col-12 col-sm-6"><p>Поддерживаем Windows, Linux и промышленные контроллеры</p></li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-6 order-lg-1">
+            <img class="panel" src="img/panel.svg" alt="Панель мониторинга ARTEX Control на экране ноутбука" width="900" height="550" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <section class="section" id="prices">
+        <h2 class="text-center">Тарифы</h2>
+        <div class="row align-items-center">
+          <div class="col-12 col-lg-4 plan-cell">
+            <article class="plan">
+              <h3>Периметр</h3>
+              <p class="plan-price">от 15 000 ₽ / месяц</p>
+              <ul>
+                <li>Аудит безопасности раз в квартал</li>
+                <li>Резервное копирование раз в сутки</li>
+                <li>Время реакции до 8 часов</li>
+                <li>Остаток часов переносится на следующий месяц</li>
+              </ul>
+              <a class="button" href="#contacts" data-plan="Периметр">Связаться с нами</a>
+            </article>
+          </div>
+          <div class="col-12 col-lg-4 plan-cell">
+            <article class="plan plan-main">
+              <h3>Корпорация</h3>
+              <p class="plan-price">от 60 000 ₽ / месяц</p>
+              <ul>
+                <li>Аудит безопасности раз в месяц</li>
+                <li>Мониторинг в рабочее время</li>
+                <li>Время реакции до 2 часов</li>
+                <li>Персональный куратор проекта</li>
+                <li>Обучение сотрудников</li>
+              </ul>
+              <a class="button button-solid" href="#contacts" data-plan="Корпорация">Связаться с нами</a>
+            </article>
+          </div>
+          <div class="col-12 col-lg-4 plan-cell">
+            <article class="plan">
+              <h3>Цитадель</h3>
+              <p class="plan-price">от 240 000 ₽ / месяц</p>
+              <ul>
+                <li>Непрерывный аудит безопасности</li>
+                <li>Мониторинг 24/7</li>
+                <li>Время реакции до 15 минут</li>
+                <li>Выделенная группа инженеров</li>
+                <li>Выезд на объект</li>
+              </ul>
+              <a class="button" href="#contacts" data-plan="Цитадель">Связаться с нами</a>
+            </article>
+          </div>
+        </div>
+        <p class="custom-plan">Не подходит ни один тариф? Оставьте заявку, и мы предложим индивидуальные условия.<br><a href="#contacts" data-plan="Индивидуальный">Получить индивидуальный тариф</a></p>
+      </section>
+      <section class="section" id="terms">
+        <h2>Типовые задачи<br>решаем быстро</h2>
+        <ul class="row plain-list">
+          <li class="col-12 col-md-4 term"><img src="img/icon-20.svg" alt="" width="64" height="64"><h3>от 1 ч</h3><p>Настройка оповещений о подозрительных входах</p></li>
+          <li class="col-12 col-md-4 term"><img src="img/icon-21.svg" alt="" width="64" height="64"><h3>от 20 ч</h3><p>Защита рабочих телефонов и ноутбуков</p></li>
+          <li class="col-12 col-md-4 term"><img src="img/icon-22.svg" alt="" width="64" height="64"><h3>от 8 ч</h3><p>Проверка безопасности приёма платежей</p></li>
+        </ul>
+      </section>
+      <section class="section" id="team">
+        <h2 class="text-center">Команда</h2>
+        <ul class="row plain-list justify-content-center">
+          <li class="col-6 col-lg-4 member">
+            <img class="picture" src="img/team-1.svg" alt="Портрет: Виктор Стальнов" width="500" height="500" loading="lazy">
+            <h3>Виктор Стальнов</h3>
+            <p>Генеральный директор</p>
+          </li>
+          <li class="col-6 col-lg-4 member">
+            <img class="picture" src="img/team-2.svg" alt="Портрет: Марина Лисовская" width="500" height="500" loading="lazy">
+            <h3>Марина Лисовская</h3>
+            <p>Руководитель аудита</p>
+          </li>
+          <li class="col-6 col-lg-4 member">
+            <img class="picture" src="img/team-3.svg" alt="Портрет: Глеб Северин" width="500" height="500" loading="lazy">
+            <h3>Глеб Северин</h3>
+            <p>Технический директор</p>
+          </li>
+          <li class="col-6 col-lg-4 member">
+            <img class="picture" src="img/team-4.svg" alt="Портрет: Дина Караева" width="500" height="500" loading="lazy">
+            <h3>Дина Караева</h3>
+            <p>Руководитель дежурной смены</p>
+          </li>
+          <li class="col-6 col-lg-4 member">
+            <img class="picture" src="img/team-5.svg" alt="Портрет: Артём Вольский" width="500" height="500" loading="lazy">
+            <h3>Артём Вольский</h3>
+            <p>Менеджер по работе с клиентами</p>
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="cases">
+        <h2 class="text-center">Последние проекты</h2>
+        <div class="slider">
+          <article class="slide">
+            <img class="picture" src="img/case-1.svg" alt="Небоскрёб на фоне красного солнца" width="800" height="560">
+            <h3>Штаб-квартира «Меридиан»</h3>
+            <time datetime="2026-10-12">12.10.2026</time>
+            <p>Объединили пропуска, камеры и вход в рабочие системы для 1 200 сотрудников.</p>
+          </article>
+          <article class="slide">
+            <img class="picture" src="img/case-2.svg" alt="Коридор между серверными стойками" width="800" height="560">
+            <h3>Дата-центр «Ядро»</h3>
+            <time datetime="2026-08-03">03.08.2026</time>
+            <p>Разделили сеть на сегменты и сократили время поиска инцидента с суток до часа.</p>
+          </article>
+          <article class="slide">
+            <img class="picture" src="img/case-3.svg" alt="Портовые краны и контейнеры на закате" width="800" height="560">
+            <h3>Порт «Южный терминал»</h3>
+            <time datetime="2026-06-21">21.06.2026</time>
+            <p>Защитили управление кранами и настроили резервный канал связи.</p>
+          </article>
+          <article class="slide">
+            <img class="picture" src="img/case-4.svg" alt="Глобус с линиями связи между городами" width="800" height="560">
+            <h3>Сеть филиалов «Орбита»</h3>
+            <time datetime="2026-04-15">15.04.2026</time>
+            <p>Связали 38 офисов общей защищённой сетью за шесть недель.</p>
+          </article>
+          <article class="slide">
+            <img class="picture" src="img/case-5.svg" alt="Микросхема с эмблемой ARTEX" width="800" height="560">
+            <h3>Модуль ARTEX Core</h3>
+            <time datetime="2026-02-09">09.02.2026</time>
+            <p>Выпустили аппаратный модуль для хранения ключей шифрования.</p>
+          </article>
+          <article class="slide">
+            <img class="picture" src="img/case-6.svg" alt="Спутниковые антенны под звёздным небом" width="800" height="560">
+            <h3>Станция связи «Полюс»</h3>
+            <time datetime="2025-11-30">30.11.2025</time>
+            <p>Наладили удалённый мониторинг оборудования, до которого сутки пути.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="reviews">
+        <h2 class="text-center">Отзывы</h2>
+        <div class="slider">
+          <blockquote class="slide review">
+            <p>После аудита получили список из сорока пунктов с понятными приоритетами. Критичные закрыли за первую неделю.</p>
+            <footer>ИТ-директор, «Меридиан»</footer>
+          </blockquote>
+          <blockquote class="slide review">
+            <p>Ночью отказал канал связи. Утром я узнал об этом из отчёта: дежурный уже переключил нас на резервный.</p>
+            <footer>Начальник смены, «Южный терминал»</footer>
+          </blockquote>
+          <blockquote class="slide review">
+            <p>Сотрудники перестали открывать странные вложения. Учебные рассылки сработали лучше любых инструкций.</p>
+            <footer>Руководитель отдела кадров, «Орбита»</footer>
+          </blockquote>
+          <blockquote class="slide review">
+            <p>Куратор отвечает по делу и без лишних терминов. Отчёты читаю сам, переводчик с технического не нужен.</p>
+            <footer>Директор, «Ядро»</footer>
+          </blockquote>
+          <blockquote class="slide review">
+            <p>Переносили архив за десять лет и боялись простоя. Работу остановили всего на сорок минут, как и обещали.</p>
+            <footer>Главный инженер, «Полюс»</footer>
+          </blockquote>
+        </div>
+      </section>
+      <section class="section" id="partners">
+        <h2 class="text-center">С нами работают</h2>
+        <p class="lead-text text-center mx-auto">Нам доверяют системы, от которых зависит работа тысяч людей</p>
+        <div class="partners">
+            <ul class="partners-row">
+              <li>МЕРИДИАН</li>
+              <li>ЯДРО</li>
+              <li>ОРБИТА</li>
+              <li>ПОЛЮС</li>
+              <li>ТЕРМИНАЛ</li>
+              <li>ВЕКТОР</li>
+              <li aria-hidden="true">МЕРИДИАН</li>
+              <li aria-hidden="true">ЯДРО</li>
+              <li aria-hidden="true">ОРБИТА</li>
+              <li aria-hidden="true">ПОЛЮС</li>
+              <li aria-hidden="true">ТЕРМИНАЛ</li>
+              <li aria-hidden="true">ВЕКТОР</li>
+            </ul>
+            <ul class="partners-row partners-row-back">
+              <li>КВАНТ</li>
+              <li>СТАЛЬ-12</li>
+              <li>АТЛАС</li>
+              <li>ГОРИЗОНТ</li>
+              <li>ИМПУЛЬС</li>
+              <li>СЕВЕР</li>
+              <li aria-hidden="true">КВАНТ</li>
+              <li aria-hidden="true">СТАЛЬ-12</li>
+              <li aria-hidden="true">АТЛАС</li>
+              <li aria-hidden="true">ГОРИЗОНТ</li>
+              <li aria-hidden="true">ИМПУЛЬС</li>
+              <li aria-hidden="true">СЕВЕР</li>
+            </ul>
+        </div>
+      </section>
+      <section class="section" id="faq">
+        <h2 class="text-center">Вопросы и ответы</h2>
+        <ol class="faq">
+          <li>
+            <details name="faq" open>
+              <summary>Кто занимается защитой?</summary>
+              <p>Штатные инженеры ARTEX: аудиторы, сетевые специалисты и дежурная смена. За каждым проектом закреплён куратор.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>С чего начинается работа?</summary>
+              <p>С бесплатного созвона и короткого аудита. По его итогам предложим план работ и подходящий тариф.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Что будет, если часы по тарифу закончатся?</summary>
+              <p>Предупредим заранее и согласуем дополнительные часы. Без вашего подтверждения работы сверх тарифа не выполняем.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Переносятся ли неиспользованные часы?</summary>
+              <p>На тарифе «Периметр» остаток переносится на следующий месяц. На остальных тарифах время резервируется за вами.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Как быстро вы реагируете на инцидент?</summary>
+              <p>От 15 минут до 8 часов, срок зависит от тарифа и указан в договоре.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Придётся ли останавливать работу компании?</summary>
+              <p>Чаще всего нет. Если простой неизбежен, назначаем его на ночь или выходной.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Как подать заявку?</summary>
+              <p>По почте, телефону или через личный кабинет. Для срочных случаев есть отдельная линия.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Подпишете ли вы NDA?</summary>
+              <p>Да, до начала аудита. Можно использовать вашу форму соглашения или нашу.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Работаете ли вы с небольшими компаниями?</summary>
+              <p>Да. Тариф «Периметр» рассчитан на команды до 50 человек.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Можно ли сменить тариф?</summary>
+              <p>Да, с первого числа следующего месяца. Достаточно написать куратору.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Обучаете ли вы сотрудников?</summary>
+              <p>Проводим занятия и учебные фишинговые рассылки, после них присылаем отчёт с рекомендациями.</p>
+            </details>
+          </li>
+          <li>
+            <details name="faq">
+              <summary>Можно ли поговорить со специалистом?</summary>
+              <p>Да. Оставьте телефон в форме ниже, и инженер вам перезвонит.</p>
+            </details>
+          </li>
+        </ol>
+      </section>
+      <section class="section wide-dark" id="contacts">
+        <div class="row">
+          <div class="col-12 col-lg-6 contacts-text">
+            <h2>Оставить заявку<br>на защиту</h2>
+            <p>Расскажите, что нужно защитить. Инженер изучит заявку и свяжется с вами, чтобы обсудить детали.</p>
+            <address>
+              <a class="phone" href="tel:88000002077">8 800 000-20-77</a>
+              <a href="mailto:hello@artex.example">hello@artex.example</a>
+            </address>
+            <img class="contacts-emblem" src="img/emblem.png" alt="">
+          </div>
+          <div class="col-12 col-lg-6">
+            <form class="request" id="request" action="https://formcarry.com/s/YOUR_FORM_ID" method="post">
+              <label class="sr-only" for="name">Ваше имя</label>
+              <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" maxlength="80" required>
+              <label class="sr-only" for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" placeholder="Телефон" autocomplete="tel" maxlength="20" pattern="[0-9+\(\)\- ]{6,20}" title="Цифры, пробелы, скобки, плюс и дефис" required>
+              <label class="sr-only" for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="E-mail" autocomplete="email" maxlength="120" required>
+              <label class="sr-only" for="message">Ваш комментарий</label>
+              <textarea id="message" name="message" placeholder="Ваш комментарий" rows="5" maxlength="2000"></textarea>
+              <label class="consent" for="consent">
+                <input id="consent" name="consent" type="checkbox" value="yes" required>
+                <span>Отправляя заявку, я даю согласие на обработку персональных данных</span>
+              </label>
+              <button class="button button-solid" type="submit">Связаться с нами</button>
+              <p class="request-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 ARTEX. Global power. Our vision.</p>
+        <p>Учебный проект. Компания, сотрудники, отзывы и цены вымышлены.</p>
+      </div>
+    </footer>
+  </body>
+</html>
