@@ -476,7 +476,8 @@
             <img class="contacts-emblem" src="img/emblem.png" alt="">
           </div>
           <div class="col-12 col-lg-6">
-            <form class="request" id="request" action="https://formcarry.com/s/YOUR_FORM_ID" method="post">
+            <form class="request" id="request" action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="546f59a2-9e2f-425f-8f9c-665b47521bdc">
               <label class="sr-only" for="name">Ваше имя</label>
               <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" maxlength="80" required>
               <label class="sr-only" for="phone">Телефон</label>
